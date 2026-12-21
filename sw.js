@@ -1,5 +1,5 @@
 // Service worker for the trader's diary PWA.
-const CACHE = 'trader-diary-cf0393b588';
+const CACHE = 'trader-diary-675102f502';
 const ASSETS = ['./', './index.html', './manifest.webmanifest',
   './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', (e) => {
